@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# Vector Database
+vector_db/
+
+# Downloaded Media
+utils/downloades/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
